@@ -1,3 +1,0 @@
-export function makeQueue(w){let q=[];if(w===1)q=Array(5).fill('normal');else if(w===2)q=Array(8).fill('normal');else if(w===3)q=[...Array(10).fill('normal'),'fast','fast'];else if(w===4)q=[...Array(12).fill('normal'),'fast','fast','fast'];else if(w===5)q=[...Array(15).fill('normal'),'big'];
-else{const pool=['normal','worker','police','doctor','fast','soldier'].slice(0,Math.min(6,3+(w>>1)));for(let i=0;i<15+(w-5)*3;i++)q.push(pool[Math.random()*pool.length|0]);for(let i=0;i<w/3|0;i++)q.push('big');for(let i=0;i<(w-3)/3|0;i++)q.push('elite');if(w%10===0)q.push('boss')}
-return q.sort(()=>Math.random()-.5)}
