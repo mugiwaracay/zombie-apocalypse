@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Zombie Apocalypse – Abandoned City</title><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script></head><body>
+<canvas id="c"></canvas><div id="dmg"></div><div id="cross"></div><div id="hm"></div><div id="toast"></div>
+<div id="hud" class="hide">
+<div id="tl"><b>LV <span id="lvl">1</span></b><div class="bar"><i id="hp"></i></div><div class="bar xp"><i id="xp"></i></div></div>
+<div id="tc"><div>WAVE <b id="wave">1</b></div><div>ZOMBIES <b id="rem">0</b></div><div id="area" style="color:#0ff;font-size:12px;letter-spacing:2px"></div><div id="cd"></div></div>
+<div id="tr"><div class="coin">● <b id="coins">0</b></div><div>KILLS <b id="kills">0</b></div></div>
+<div id="br"><div id="wname"></div><div><b id="mag">0</b> / <span id="res">0</span></div><div class="bar rl"><i id="rl"></i></div></div>
+<div id="pops"></div></div>
+<div id="touch" class="hide"><div id="joy"><div id="knob"></div></div><div id="look"></div>
+<button id="bF">FIRE</button><button id="bR">RELOAD</button><button id="bJ">JUMP</button><button id="bS">SPRINT</button><button id="bP">II</button></div>
+<div id="menu" class="scr"><h1>ZOMBIE <em>APOCALYPSE</em></h1><h3>ABANDONED CITY</h3>
+<button id="mPlay">PLAY</button><button id="mShop">WEAPON SHOP</button><button id="mInv">INVENTORY</button><button id="mStats">PLAYER STATS</button><button id="mSet">SETTINGS</button>
+<p class="hint">WASD gerak • Mouse arah • Klik kiri tembak • R reload • Shift sprint • Space lompat • ESC pause</p></div>
+<div id="pause" class="scr hide"><h2>PAUSED</h2><button id="pRes">RESUME</button><button id="pShop">WEAPON SHOP</button><button id="pMenu">MAIN MENU</button></div>
+<div id="over" class="scr hide"><h2 class="red">GAME OVER</h2><p id="overT"></p><button id="oAgain">PLAY AGAIN</button><button id="oMenu">MAIN MENU</button></div>
+<div id="shop" class="scr hide"><h2>WEAPON SHOP <span class="coin">● <b id="sCoins">0</b></span></h2><div id="cards"></div><button id="shopX">BACK</button></div>
+<div id="stats" class="scr hide"><h2>PLAYER STATS</h2><div id="statT"></div><button class="back">BACK</button></div>
+<div id="set" class="scr hide"><h2>SETTINGS</h2><label>Grafik <select id="q"><option value="low">Low</option><option value="high">High</option></select></label><label>Volume <input id="vol" type="range" min="0" max="1" step=".05"></label><button class="back">BACK</button></div>
+<script type="module" src="main.js"></script></body></html>
